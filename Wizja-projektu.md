@@ -7,8 +7,11 @@ Celem projektu będzie stworzenie podsystemu (modułu) obsługi nieprzechwyconyc
 * Moduł dodaje komentarz do issue w przypadku kiedy issue został stworzony wcześniej.
 * Moduł próbuje dokonać restartu węzła w przypadku wystąpienia błędu.
 (Moduł przesyła informację o węzłach do kanałów)
+
 ### Wymagania niefunkcjonalne
+
 Wymagania techniczne
+
 Użycie bibliotek / technologii:
 * Java 8
 * Spring
@@ -16,6 +19,7 @@ Użycie bibliotek / technologii:
 * AspectJ
 * Hazelcast
 * Gradle
+
 ### Przydatne linki
 * https://wiki.age.agh.edu.pl/display/DEV/Home
 * https://gradle.org/documentation/
