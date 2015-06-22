@@ -1,0 +1,1 @@
+Strony zawierają dokumentację projektu, realizowanego w ramach laboratoriów z Technik Obiektowych i Komponentowych.
